@@ -7,6 +7,7 @@ point. All math runs on `u128`, so 18-decimal values round-trip exactly.
     1.2345
 
 Build with `cargo build --release`, test with `cargo test`. Pass
-`--decimals N` to trim the fractional part to N digits.
+`--decimals N` to trim the fractional part to N digits; values are
+truncated, never rounded.
 
 License: MIT.
